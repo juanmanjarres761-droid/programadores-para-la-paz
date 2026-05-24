@@ -1,0 +1,4 @@
+pregunta 4:¿Qué relación encuentras entre el uso responsable de la información en internet, la participación ciudadana y la organización del trabajo técnico con herramientas como Git? 
+ 
+La conexión reside en la trazabilidad y la transparencia. El uso responsable de la información asegura que los datos sean verdaderos, lo cual es el impulso de una participación ciudadana consciente y libre de alteraciones. Al trasladar esto al plano técnico, herramientas como Git actúan como un registro histórico de "quién hizo qué y por qué", fomentando una cultura de rendición de cuentas. En decir, organizar el trabajo con rigidez técnica es una forma de civismo digital: garantiza que el conocimiento sea auditable, colaborativo y honesto. Así, la ética informativa se traduce en procesos técnicos que fortalecen la confianza colectiva en el entorno digital. 
+
