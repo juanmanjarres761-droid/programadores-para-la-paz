@@ -1,0 +1,6 @@
+Repositorio
+Es un  espacio donde se almacenan y organizan los archivos de un proyecto , junto con su historial de cambios, herramientas como git usan repositorios para guardar el código.
+Commit
+es un registro de los cambios realizados en un proyecto dentro de un repositorio de git, cada commit almacena una versión específica del proyecto junto un mensaje descriptivo de los cambios que se hicieron
+Push
+es un comando de git que se utiliza para enviar los commit realizados a un repositorio local hacia un repositorio remoto

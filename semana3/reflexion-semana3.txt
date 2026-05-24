@@ -1,0 +1,1 @@
+es importante que los proyectos de software tengan un registro de cambios usando herramientas como git porque permite guardar el historial de modificaciones realizados en el código, esto ayuda a los desarrolladores a saber qué cambios se hicieron, cuando y quien los realizó
