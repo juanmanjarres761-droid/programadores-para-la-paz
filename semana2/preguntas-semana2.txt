@@ -1,0 +1,4 @@
+pregunta 1: 2
+pregunta 2: 2
+Pregunta 3: 3
+Pregunta 4: 2

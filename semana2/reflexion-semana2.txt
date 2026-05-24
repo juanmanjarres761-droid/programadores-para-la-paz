@@ -1,0 +1,1 @@
+pregunta 9:es de suma importancia para un desarrolador saber usar la terminal porque es la que le permite navegar, crear, mover y organizar archivos de forma rapida y eficaz dentro de un proyecto, muchas herramientas de programacion y control de versiones como git funcional principalmente desde la terminal, tambien facilita la automatizacion de tareas entre otras cosas.

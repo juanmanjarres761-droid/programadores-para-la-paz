@@ -1,0 +1,13 @@
+mkdir semana 2
+cd semana2
+touch preguntas-semana2.txt
+touch reflexion-semana2.txt
+touch comandos-terminal.txt
+nano preguntas-semana2.txt
+nano reflexion-semana2.txt
+nano comandos-terminal.txt
+cd ..
+git status
+git add .
+git commit -m "actividad semana2"
+git push
